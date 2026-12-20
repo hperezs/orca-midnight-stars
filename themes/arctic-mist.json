@@ -3,25 +3,25 @@
   "base": "light",
   "tokens": {
     "--background": "#f0f5fb",
-    "--editor-surface": "#f4f8fd",
-    "--card": "#f7fafe",
+    "--editor-surface": "#e6f0fc",
+    "--card": "#f8fbff",
     "--popover": "#fafcff",
-    "--primary": "#1d6fd6",
-    "--secondary": "#e1ebf6",
-    "--muted": "#e9f1fa",
-    "--accent": "#dce8f7",
-    "--border": "#cbd9ec",
-    "--input": "#cddbec",
-    "--sidebar": "#e6eef8",
-    "--sidebar-border": "#c4d4e8",
+    "--primary": "#1a6cd6",
+    "--secondary": "#d2e5fc",
+    "--muted": "#ddeaf9",
+    "--accent": "#c9e0fc",
+    "--border": "#bdd4f0",
+    "--input": "#c2d8f2",
+    "--sidebar": "#e4eefb",
+    "--sidebar-border": "#bdd3ee",
     "--foreground": "#10203a",
     "--popover-foreground": "#10203a",
-    "--primary-foreground": "#f7fafe",
-    "--secondary-foreground": "#1c3254",
-    "--muted-foreground": "#4a6282",
-    "--accent-foreground": "#0c1a30",
+    "--primary-foreground": "#f8fbff",
+    "--secondary-foreground": "#0c2447",
+    "--muted-foreground": "#435d82",
+    "--accent-foreground": "#091d3a",
     "--ring": "#3b8beb",
-    "--sidebar-foreground": "#182b49"
+    "--sidebar-foreground": "#152947"
   },
   "background": {
     "path": "assets/arctic-mist.png",
@@ -38,7 +38,7 @@
         "string.comment"
       ],
       "settings": {
-        "foreground": "#627a99",
+        "foreground": "#547096",
         "fontStyle": "italic"
       }
     },
@@ -53,7 +53,7 @@
         "keyword.operator.expression"
       ],
       "settings": {
-        "foreground": "#165ec2"
+        "foreground": "#1254c4"
       }
     },
     {
@@ -63,7 +63,7 @@
         "support.function"
       ],
       "settings": {
-        "foreground": "#0b7b99"
+        "foreground": "#007699"
       }
     },
     {
@@ -76,7 +76,7 @@
         "support.class"
       ],
       "settings": {
-        "foreground": "#5148b8"
+        "foreground": "#5640c4"
       }
     },
     {
@@ -87,7 +87,7 @@
         "punctuation.definition.string"
       ],
       "settings": {
-        "foreground": "#b85d00"
+        "foreground": "#b85600"
       }
     },
     {
@@ -99,7 +99,7 @@
         "support.constant"
       ],
       "settings": {
-        "foreground": "#c43e32"
+        "foreground": "#cc372b"
       }
     },
     {
@@ -110,7 +110,7 @@
         "support.class.component"
       ],
       "settings": {
-        "foreground": "#0d7a6c"
+        "foreground": "#087a6b"
       }
     },
     {
@@ -122,7 +122,7 @@
         "variable.parameter"
       ],
       "settings": {
-        "foreground": "#234572"
+        "foreground": "#1d4278"
       }
     },
     {
@@ -133,7 +133,7 @@
         "meta.definition.variable"
       ],
       "settings": {
-        "foreground": "#10203a"
+        "foreground": "#0e2240"
       }
     },
     {
@@ -143,7 +143,7 @@
         "variable.other.enummember"
       ],
       "settings": {
-        "foreground": "#a64b2a"
+        "foreground": "#a64322"
       }
     },
     {
@@ -155,7 +155,7 @@
         "meta.brace"
       ],
       "settings": {
-        "foreground": "#4a688c"
+        "foreground": "#3b5d8a"
       }
     },
     {
@@ -164,7 +164,7 @@
         "entity.name.section"
       ],
       "settings": {
-        "foreground": "#165ec2",
+        "foreground": "#1254c4",
         "fontStyle": "bold"
       }
     },
@@ -174,7 +174,7 @@
         "markup.fenced_code"
       ],
       "settings": {
-        "foreground": "#b85d00"
+        "foreground": "#1254c4"
       }
     },
     {
@@ -183,7 +183,7 @@
         "meta.diff.header.to-file"
       ],
       "settings": {
-        "foreground": "#137a4b"
+        "foreground": "#0f7a4a"
       }
     },
     {
@@ -192,7 +192,7 @@
         "meta.diff.header.from-file"
       ],
       "settings": {
-        "foreground": "#c4384b"
+        "foreground": "#c73448"
       }
     },
     {
@@ -200,7 +200,7 @@
         "markup.changed"
       ],
       "settings": {
-        "foreground": "#b85d00"
+        "foreground": "#b85600"
       }
     },
     {
@@ -209,7 +209,7 @@
         "invalid.illegal"
       ],
       "settings": {
-        "foreground": "#c4384b"
+        "foreground": "#c73448"
       }
     }
   ]
