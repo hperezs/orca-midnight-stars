@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "base": "light",
+  "tokens": {
+    "--background": "#f0f5fb",
+    "--editor-surface": "#e6f0fc",
+    "--card": "#f8fbff",
+    "--popover": "#fafcff",
+    "--primary": "#1a6cd6",
+    "--secondary": "#d2e5fc",
+    "--muted": "#ddeaf9",
+    "--accent": "#c9e0fc",
+    "--border": "#bdd4f0",
+    "--input": "#c2d8f2",
+    "--sidebar": "#e4eefb",
+    "--sidebar-border": "#bdd3ee",
+    "--foreground": "#10203a",
+    "--popover-foreground": "#10203a",
+    "--primary-foreground": "#f8fbff",
+    "--secondary-foreground": "#0c2447",
+    "--muted-foreground": "#435d82",
+    "--accent-foreground": "#091d3a",
+    "--ring": "#3b8beb",
+    "--sidebar-foreground": "#152947"
+  },
+  "background": {
+    "path": "assets/arctic-snowfall.png",
+    "videoPath": "assets/arctic-snowfall.mp4",
+    "size": "cover",
+    "position": "center",
+    "opacity": 0.9
+  },
+  "tokenColors": [
+    {
+      "scope": [
+        "comment",
+        "punctuation.definition.comment",
+        "string.comment"
+      ],
+      "settings": {
+        "foreground": "#547096",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage",
+        "storage.type",
+        "storage.modifier",
+        "keyword.control",
+        "keyword.operator.new",
+        "keyword.operator.expression"
+      ],
+      "settings": {
+        "foreground": "#1254c4"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "meta.function-call",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#007699"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "entity.name.namespace",
+        "entity.other.inherited-class",
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "#5640c4"
+      }
+    },
+    {
+      "scope": [
+        "string",
+        "string.quoted",
+        "string.template",
+        "punctuation.definition.string"
+      ],
+      "settings": {
+        "foreground": "#b85600"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric",
+        "constant.language",
+        "constant.character",
+        "constant.other.color",
+        "support.constant"
+      ],
+      "settings": {
+        "foreground": "#cc372b"
+      }
+    },
+    {
+      "scope": [
+        "constant.character.escape",
+        "string.regexp",
+        "entity.name.tag",
+        "support.class.component"
+      ],
+      "settings": {
+        "foreground": "#087a6b"
+      }
+    },
+    {
+      "scope": [
+        "entity.other.attribute-name",
+        "meta.property-name",
+        "support.type.property-name.json",
+        "variable.other.property",
+        "variable.parameter"
+      ],
+      "settings": {
+        "foreground": "#1d4278"
+      }
+    },
+    {
+      "scope": [
+        "variable",
+        "variable.other",
+        "variable.other.readwrite",
+        "meta.definition.variable"
+      ],
+      "settings": {
+        "foreground": "#0e2240"
+      }
+    },
+    {
+      "scope": [
+        "variable.language",
+        "variable.other.constant",
+        "variable.other.enummember"
+      ],
+      "settings": {
+        "foreground": "#a64322"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator",
+        "punctuation",
+        "punctuation.separator",
+        "punctuation.terminator",
+        "meta.brace"
+      ],
+      "settings": {
+        "foreground": "#3b5d8a"
+      }
+    },
+    {
+      "scope": [
+        "markup.heading",
+        "entity.name.section"
+      ],
+      "settings": {
+        "foreground": "#1254c4",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": [
+        "markup.inline.raw",
+        "markup.fenced_code"
+      ],
+      "settings": {
+        "foreground": "#1254c4"
+      }
+    },
+    {
+      "scope": [
+        "markup.inserted",
+        "meta.diff.header.to-file"
+      ],
+      "settings": {
+        "foreground": "#0f7a4a"
+      }
+    },
+    {
+      "scope": [
+        "markup.deleted",
+        "meta.diff.header.from-file"
+      ],
+      "settings": {
+        "foreground": "#c73448"
+      }
+    },
+    {
+      "scope": [
+        "markup.changed"
+      ],
+      "settings": {
+        "foreground": "#b85600"
+      }
+    },
+    {
+      "scope": [
+        "invalid",
+        "invalid.illegal"
+      ],
+      "settings": {
+        "foreground": "#c73448"
+      }
+    }
+  ]
+}

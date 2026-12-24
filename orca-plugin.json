@@ -3,9 +3,9 @@
   "id": "midnight-stars",
   "publisher": "hperezs",
   "name": "Midnight Stars",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "execution": "data",
-  "description": "Calming blue Orca theme duo: Midnight Stars (deep midnight navy + slow twinkling night sky) and Arctic Mist (soft glacier-blue light mode + subtle shimmering ice-light bokeh), with crisp warm-accent syntax and matching terminal palettes.",
+  "description": "Calming blue Orca theme collection: Midnight Stars & Midnight Snow (dark), Arctic Mist & Arctic Snowfall (light), with crisp warm-accent syntax, matching terminal palettes, and subtle animated backdrops.",
   "license": "MIT",
   "repository": "https://github.com/hperezs/orca-midnight-stars",
   "engines": {
@@ -19,9 +19,19 @@
         "path": "themes/midnight-stars.json"
       },
       {
+        "id": "midnight-snow",
+        "title": "Midnight Snow",
+        "path": "themes/midnight-snow.json"
+      },
+      {
         "id": "arctic-mist",
         "title": "Arctic Mist",
         "path": "themes/arctic-mist.json"
+      },
+      {
+        "id": "arctic-snowfall",
+        "title": "Arctic Snowfall",
+        "path": "themes/arctic-snowfall.json"
       }
     ],
     "terminalThemes": [
