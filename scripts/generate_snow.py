@@ -59,13 +59,13 @@ def build_ascii_backdrop(backdrop_file, style):
                 if ch_char == " ":
                     continue
                 mask = GLYPH_MASKS[ch_char][:, :, None]
-                # Deepen glyph color slightly for crisp readability on light background
-                col = np.clip(arr[r, c] * 0.72, 12, 235)
+                # Deepen glyph color for crisp punch through the light chat veil
+                col = np.clip(arr[r, c] * 0.60, 10, 225)
                 cell = canvas[y0:y0 + CH, c * CW:c * CW + CW]
                 canvas[y0:y0 + CH, c * CW:c * CW + CW] = cell * (1.0 - mask) + col[None, None, :] * mask
     else:
-        # Dark modes (night / sunset): deep atmospheric base + glowing colored pure-symbol ASCII
-        bg_small = np.clip(arr * 0.30, 0, 255).astype(np.uint8)
+        # Dark modes (night / sunset): rich atmospheric base + vivid colored pure-symbol ASCII
+        bg_small = np.clip(arr * 0.38, 0, 255).astype(np.uint8)
         canvas = np.asarray(
             Image.fromarray(bg_small, mode="RGB").resize((W, H), Image.Resampling.BILINEAR),
             dtype=np.float32,
@@ -74,12 +74,12 @@ def build_ascii_backdrop(backdrop_file, style):
             y0 = r * CH
             for c in range(COLS):
                 v = luma[r, c]
-                idx = min(len(RAMP) - 1, int((v ** 0.92) * len(RAMP)))
+                idx = min(len(RAMP) - 1, int((v ** 0.86) * len(RAMP)))
                 ch_char = RAMP[idx]
                 if ch_char == " ":
                     continue
                 mask = GLYPH_MASKS[ch_char][:, :, None]
-                col = np.clip(arr[r, c] * 1.22, 0, 255)
+                col = np.clip(arr[r, c] * 1.38, 0, 255)
                 cell = canvas[y0:y0 + CH, c * CW:c * CW + CW]
                 canvas[y0:y0 + CH, c * CW:c * CW + CW] = cell * (1.0 - mask) + col[None, None, :] * mask
 

@@ -28,7 +28,7 @@
     "videoPath": "assets/arctic-mist.mp4",
     "size": "cover",
     "position": "center",
-    "opacity": 0.9
+    "opacity": 1
   },
   "tokenColors": [
     {
