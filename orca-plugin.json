@@ -3,9 +3,9 @@
   "id": "midnight-stars",
   "publisher": "hperezs",
   "name": "Midnight Stars",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "execution": "data",
-  "description": "Calming blue Orca theme collection: Midnight Stars & Midnight Snow (dark), Arctic Mist & Arctic Snowfall (light), with crisp warm-accent syntax, matching terminal palettes, and subtle animated backdrops.",
+  "description": "Calming alpine Orca theme collection: Midnight Stars, Midnight Snow (night cabin), Alpine Dusk (sunset cabin), Arctic Mist, and Arctic Snowfall (day cabin), with matching terminal palettes and gentle animated backdrops.",
   "license": "MIT",
   "repository": "https://github.com/hperezs/orca-midnight-stars",
   "engines": {
@@ -24,6 +24,11 @@
         "path": "themes/midnight-snow.json"
       },
       {
+        "id": "alpine-dusk",
+        "title": "Alpine Dusk",
+        "path": "themes/alpine-dusk.json"
+      },
+      {
         "id": "arctic-mist",
         "title": "Arctic Mist",
         "path": "themes/arctic-mist.json"
@@ -39,6 +44,11 @@
         "id": "midnight-stars",
         "title": "Midnight Stars",
         "path": "terminal/midnight-stars.json"
+      },
+      {
+        "id": "alpine-dusk",
+        "title": "Alpine Dusk",
+        "path": "terminal/alpine-dusk.json"
       },
       {
         "id": "arctic-mist",
